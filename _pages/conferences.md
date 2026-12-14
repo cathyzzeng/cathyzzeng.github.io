@@ -16,7 +16,7 @@ nav_order: 3
 [Graduate Women in Economic Theory 2027 Conference](https://econ.columbia.edu/event/2027-graduate-women-in-economic-theory-gwiet27/)
 - :round_pushpin: New York, NY
 - :spiral_calendar: April 9--10, 2027
-- 
+
 [Midwest International Trade & Theory Conference, Spring 2027](https://sites.google.com/view/midwesttradetheoryconference)
 - :round_pushpin: Boulder, CO
 - :spiral_calendar: April 16--18, 2027
