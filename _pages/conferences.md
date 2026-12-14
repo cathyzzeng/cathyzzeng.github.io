@@ -49,7 +49,7 @@ nav_order: 3
 
 [15th Warwick Economics PhD Conference](https://warwick.ac.uk/fac/soc/economics/research/phd-conference-2027/)
 - :round_pushpin: Warwick, UK
-- :spiral_calendar: May 2027
+- :spiral_calendar: May 24--26, 2027
 
 [Economics Graduate Student Conference](https://sites.wustl.edu/egsc/)
 - :round_pushpin: St. Louis, MO
