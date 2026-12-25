@@ -52,7 +52,7 @@ jobs:
 
       - name: Upload upgrade report 📄
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: al-folio-upgrade-report
           path: al-folio-upgrade-report.md
