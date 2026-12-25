@@ -2,7 +2,7 @@
 layout: page
 permalink: /conferences/
 title: conferences
-description: This page serves as a guide for upcoming economic theory conferences. Entries marked with an asterisk* are specifically for graduate students.
+description: This page serves as a guide for upcoming economic theory conferences. Entries marked with an *asterisk are specifically for graduate students.
 nav: true
 nav_order: 3
 ---
