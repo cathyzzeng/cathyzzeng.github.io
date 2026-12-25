@@ -61,6 +61,8 @@ nav_order: 3
 - :round_pushpin: St. Louis, MO
 - :spiral_calendar: October 2027
 
+<hr>
+
 <h3>2028</h3>
 
 [MATCH-UP 2028](https://www.dcs.gla.ac.uk/research/algorithms/MATCHUP/)
