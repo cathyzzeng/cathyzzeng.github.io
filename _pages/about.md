@@ -24,7 +24,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am an Economics PhD Candidate at the University of Rochester.
+I am an Economics PhD Candidate at the University of Rochester. From January to February 2027, I am visiting the University of Melbourne.
 
 My research is in the area of microeconomic theory, specializing in matching, market design, and game theory.
 
